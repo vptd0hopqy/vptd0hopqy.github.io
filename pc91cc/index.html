@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pc91cc官网入口_官方门户与品牌资讯_安全访问指引</title>
+<meta name="description" content="pc91cc官网入口官方门户，提供品牌介绍、产品资讯、访问指引与常见问题解答，帮助用户安全、准确地找到pc91cc官网入口。">
+<meta name="keywords" content="pc91cc官网入口,官方门户,品牌资讯,访问指引">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#134b48;
+  --brand-light:#e6f2f0;
+  --accent:#c9843b;
+  --accent-light:#fbf0e3;
+  --ink:#1c2b2e;
+  --ink-soft:#4a5c60;
+  --line:#d8e3e2;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(19,75,72,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,1.9rem);color:var(--brand-dark)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-soft)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* Header */
+header.site{position:sticky;top:0;z-index:50;background:rgba(246,250,249,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.3px;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block}
+nav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0}
+nav a{font-size:.94rem;font-weight:600;color:var(--ink-soft);padding:.25rem 0;border-bottom:2px solid transparent}
+nav a:hover,nav a:focus-visible{color:var(--brand-dark);border-bottom-color:var(--brand);text-decoration:none}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.2rem .3rem .2rem .8rem}
+.search-box input{border:0;background:transparent;padding:.35rem 0;width:9rem;font-size:.86rem;color:var(--ink);outline:none}
+.search-box input::placeholder{color:#8ba0a1}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.82rem;cursor:pointer}
+.search-box button:hover{background:var(--brand-dark)}
+.menu-toggle{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;width:42px;height:38px;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:4px}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--brand-dark);transition:.25s}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#eaf5f3 0%,#f9fbfa 55%,#fbf0e3 100%)}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:clamp(2.2rem,6vw,4.5rem) 0}
+.badge{display:inline-block;background:var(--brand-light);color:var(--brand-dark);font-size:.8rem;font-weight:700;padding:.32rem .8rem;border-radius:999px;letter-spacing:.5px;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.75rem,4vw,2.9rem);color:var(--brand-dark);margin-bottom:.55em}
+.hero h1 .hl{background:linear-gradient(transparent 62%,var(--accent-light) 62%);padding:0 .1em}
+.hero p.lead{font-size:1.05rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.7rem 1.5rem;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,107,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none;color:var(--brand-dark)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;transform:rotate(1.2deg)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;margin-top:2rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats div span{font-size:.84rem;color:var(--ink-soft)}
+
+/* Sections */
+section{padding:clamp(2.4rem,6vw,4rem) 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head p{margin-bottom:0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d4d1}
+.card h3{color:var(--brand-dark);margin-bottom:.4em}
+.card p{margin-bottom:0;font-size:.95rem}
+.card .tag{display:inline-block;font-size:.74rem;font-weight:700;color:var(--accent);background:var(--accent-light);padding:.15rem .6rem;border-radius:999px;margin-bottom:.8rem}
+.ico{width:44px;height:44px;border-radius:12px;background:var(--brand-light);color:var(--brand-dark);display:flex;align-items:center;justify-content:center;font-size:1.25rem;font-weight:800;margin-bottom:.9rem}
+
+/* About / text block */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.mini-list{list-style:none;padding:0;margin:1rem 0 0}
+.mini-list li{position:relative;padding-left:1.6rem;margin-bottom:.6rem;color:var(--ink-soft);font-size:.96rem}
+.mini-list li::before{content:"";position:absolute;left:0;top:.62em;width:.55rem;height:.55rem;border-radius:50%;background:var(--accent)}
+
+/* Guide steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{counter-increment:step;content:counter(step);position:absolute;top:-14px;left:1.2rem;width:32px;height:32px;border-radius:50%;background:var(--brand);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.step h3{font-size:1rem;margin-top:.5rem}
+.step p{font-size:.9rem;margin-bottom:0}
+
+/* FAQ */
+.faq{max-width:52rem}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-item button{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq-item button:hover{background:var(--brand-light)}
+.faq-item .ans{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item .ans p{font-size:.94rem;margin:0;padding-bottom:1rem}
+.faq-item.open .ans{max-height:260px}
+.faq-item .chev{transition:transform .25s;color:var(--accent);font-weight:800}
+.faq-item.open .chev{transform:rotate(45deg)}
+
+/* News list */
+.news-list{display:grid;gap:1rem}
+.news-item{display:grid;grid-template-columns:96px 1fr auto;gap:1rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;transition:border-color .2s,box-shadow .2s}
+.news-item:hover{border-color:#b9d4d1;box-shadow:var(--shadow)}
+.news-item time{font-size:.8rem;color:var(--ink-soft);background:var(--brand-light);border-radius:8px;text-align:center;padding:.4rem .2rem;font-weight:700;color:var(--brand-dark)}
+.news-item h3{font-size:1rem;margin:0 0 .25em}
+.news-item p{font-size:.88rem;margin:0}
+.like-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .9rem;font-size:.85rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;transition:.2s;white-space:nowrap}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.active{background:var(--accent-light);border-color:var(--accent);color:#a2652a;font-weight:700}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;font-size:.86rem;cursor:pointer;color:var(--ink-soft);transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.no-result{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:12px;color:var(--ink-soft);text-align:center}
+
+/* CTA band */
+.cta-band{background:linear-gradient(120deg,var(--brand-dark),var(--brand));color:#fff;border-radius:20px;padding:clamp(1.8rem,5vw,3rem);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem}
+.cta-band h2{color:#fff;margin-bottom:.3em}
+.cta-band p{color:#d9ecea;margin-bottom:0;max-width:36em}
+.cta-band .btn-primary{background:var(--accent);box-shadow:none}
+.cta-band .btn-primary:hover{background:#b1712f}
+.cta-band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+
+/* footer */
+footer.site{background:#10312f;color:#c8dcd9;padding:3rem 0 1.6rem;margin-top:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.foot-grid p,footer.site li{font-size:.88rem;color:#a9c6c3}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.45rem}
+footer.site a{color:#d6e8e6}
+footer.site a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;font-size:.8rem;color:#8fb0ad;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#10312f;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.top-btn{position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--brand);color:#fff}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{transform:none;max-width:560px}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  nav ul{gap:.8rem}
+  .search-box input{width:7rem}
+}
+@media (max-width:860px){
+  .menu-toggle{display:flex}
+  nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 0}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;width:min(1160px,92vw);margin:0 auto}
+  nav a{display:block;padding:.7rem .2rem;border-bottom:1px solid var(--line);border-left:3px solid transparent}
+  nav a:hover{border-left-color:var(--brand);padding-left:.6rem}
+  .nav-bar{position:relative;flex-wrap:wrap}
+  .nav-tools{order:3;width:100%;justify-content:space-between}
+  .search-box{flex:1}
+  .search-box input{width:100%}
+  .grid-3{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .news-item{grid-template-columns:80px 1fr;gap:.7rem}
+  .news-item .like-btn{grid-column:2;justify-self:start}
+  .hero-stats{gap:1.2rem}
+}
+@media (max-width:560px){
+  .steps{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .cta-band{flex-direction:column;align-items:flex-start}
+  .hero-actions .btn{width:100%;justify-content:center}
+  .grid-2{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo"><span class="dot"></span>pc91cc官网入口</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#services">核心服务</a></li>
+        <li><a href="#guide">访问指引</a></li>
+        <li><a href="#news">最新资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" id="searchForm" role="search">
+        <label for="siteSearch" class="sr-only">站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索入口指引 / 资讯" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">官方门户 · 2026 版</span>
+        <h1 id="heroTitle">pc91cc官网入口，<br><span class="hl">准确抵达官方门户</span>的每一步</h1>
+        <p class="lead">pc91cc官网入口是品牌对外统一的访问门户。本页集中说明入口的识别方式、访问路径与常见疑问，帮助新老用户在繁杂的网络信息中快速、安全地找到真正的 pc91cc官网入口，并了解品牌提供的核心服务与近期动态。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">查看访问指引</a>
+          <a class="btn btn-ghost" href="#services">了解核心服务</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 年</strong><span>品牌持续运营</span></div>
+          <div><strong>4 步</strong><span>标准访问流程</span></div>
+          <div><strong>7×24</strong><span>在线支持响应</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=70" alt="pc91cc官网入口品牌团队在办公区查看数据看板与访问入口示意图" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="aboutTitle">关于 pc91cc官网入口</h2>
+        <p>pc91cc官网入口承载品牌对外信息发布与用户服务入口的双重角色。我们把入口的稳定性、可识别性和访问体验放在首位，让每一次访问都有明确的落脚点。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>一个入口，多重保障</h3>
+          <p>品牌自成立以来，始终以“入口清晰、信息可信”为基本准则。pc91cc官网入口并非单一页面，而是一套围绕访问路径建立的说明体系：入口位置、页面特征、验证方式与异常处理，都在这里被逐条讲清楚。</p>
+          <p>我们鼓励用户通过官方渠道核对 pc91cc官网入口的信息，而不是依赖来路不明的转发链接。页面上公开的访问说明会随版本更新同步维护，确保你在任何时间看到的都是当前有效的内容。</p>
+          <ul class="mini-list">
+            <li>入口路径长期固定，页面结构保持稳定，便于记忆与核对</li>
+            <li>访问说明按步骤拆解，新手也能独立完成</li>
+            <li>异常状态有明确的反馈渠道，不必反复尝试</li>
+            <li>资讯栏目按周更新，入口变动第一时间公告</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=900&q=70" alt="pc91cc官网入口品牌运营人员核对官方门户访问路径与说明文档" width="900" height="640" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="servicesTitle">围绕 pc91cc官网入口的核心服务</h2>
+        <p>入口不只是一个地址，它背后连接着信息查询、访问协助与问题处理等一整套服务。以下四项是用户使用频率最高的部分。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">1</div>
+          <span class="tag">入口识别</span>
+          <h3>官方入口真伪核对</h3>
+          <p>通过页面标识、版本号与公告栏三处信息交叉比对，判断所访问的 pc91cc官网入口是否为当前有效版本。我们给出一份可逐项勾选的核对清单，减少误入仿冒页面的概率。</p>
+        </article>
+        <article class="card">
+          <div class="ico">2</div>
+          <span class="tag">访问协助</span>
+          <h3>多终端访问说明</h3>
+          <p>手机、平板、桌面浏览器分别对应的访问方式与显示差异，都在此处说明。针对移动端网络波动造成的加载缓慢，也提供了简化版访问建议，保证入口可用。</p>
+        </article>
+        <article class="card">
+          <div class="ico">3</div>
+          <span class="tag">信息发布</span>
+          <h3>公告与版本同步</h3>
+          <p>pc91cc官网入口的每次说明调整都会以公告形式发布，包含变更原因、生效时间与影响范围。用户可据此判断自己保存的入口信息是否仍然适用，避免使用过期路径。</p>
+        </article>
+        <article class="card">
+          <div class="ico">4</div>
+          <span class="tag">问题处理</span>
+          <h3>异常访问反馈通道</h3>
+          <p>当入口出现无法加载、提示异常或验证失败时，可通过反馈通道提交终端类型与错误提示。我们按优先级跟进，并在资讯栏目同步处理进展，让问题处理过程可追踪。</p>
+        </article>
+        <article class="card">
+          <div class="ico">5</div>
+          <span class="tag">使用引导</span>
+          <h3>新用户上手说明</h3>
+          <p>第一次接触 pc91cc官网入口的用户，可从四步指引开始：认识入口、核对信息、完成访问、保存记录。每一步都配有简短说明，避免信息过载。</p>
+        </article>
+        <article class="card">
+          <div class="ico">6</div>
+          <span class="tag">安全提示</span>
+          <h3>访问风险提醒</h3>
+          <p>我们持续提示用户警惕非官方渠道发布的所谓“快捷入口”。任何要求额外输入敏感信息、诱导下载未知程序的页面，都与 pc91cc官网入口无关，请立即停止访问并反馈。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guideTitle">四步抵达 pc91cc官网入口</h2>
+        <p>把复杂的访问过程拆成四个清晰步骤，每一步只做一件事。按顺序执行，通常在两分钟内即可完成。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>认准官方标识</h3>
+          <p>确认页面顶部品牌标识与版本信息与公告一致，这是判断 pc91cc官网入口的第一道依据。</p>
+        </article>
+        <article class="step">
+          <h3>核对入口信息</h3>
+          <p>比对路径结构、页面标题与公告栏日期，三者一致即可视为当前有效入口。</p>
+        </article>
+        <article class="step">
+          <h3>完成正常访问</h3>
+          <p>使用常用浏览器直接访问，不通过第三方跳转链接，减少中间环节带来的偏差。</p>
+        </article>
+        <article class="step">
+          <h3>保存并记录</h3>
+          <p>将确认后的入口加入书签，并记下核对日期，便于下次快速复用同一路径。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="newsTitle">入口资讯与公告</h2>
+        <p>与 pc91cc官网入口相关的版本说明、使用提示与答疑汇总，按时间倒序整理。可输入关键词筛选，或点击标签快速定位。</p>
+      </div>
+
+      <div class="chips" id="chips" role="group" aria-label="资讯标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="公告">公告</button>
+        <button class="chip" data-filter="指引">指引</button>
+        <button class="chip" data-filter="安全">安全</button>
+        <button class="chip" data-filter="答疑">答疑</button>
+      </div>
+
+      <div class="news-list" id="newsList">
+        <article class="news-item" data-tag="公告">
+          <time datetime="2026-12-01">12-01</time>
+          <div>
+            <h3>pc91cc官网入口访问说明完成年度校订</h3>
+            <p>本次校订统一了入口路径的表述方式，并更新了多终端访问的显示差异说明，旧版说明自公告日起停止适用。</p>
+          </div>
+          <button class="like-btn" type="button" data-count="128"><span>♡</span> <b>128</b></button>
+        </article>
+        <article class="news-item" data-tag="指引">
+          <time datetime="2026-11-24">11-24</time>
+          <div>
+            <h3>移动端访问 pc91cc官网入口的简化建议</h3>
+            <p>针对弱网环境，建议关闭后台应用并优先使用系统内置浏览器访问，可显著缩短页面首屏加载时间。</p>
+          </div>
+          <button class="like-btn" type="button" data-count="96"><span>♡</span> <b>96</b></button>
+        </article>
+        <article class="news-item" data-tag="安全">
+          <time datetime="2026-11-15">11-15</time>
+          <div>
+            <h3>警惕非官方渠道散布的“快捷入口”</h3>
+            <p>近期出现以弹窗形式推广的所谓快捷入口，与 pc91cc官网入口无任何关联。请以本门户公布的访问说明为准。</p>
+          </div>
+          <button class="like-btn" type="button" data-count="213"><span>♡</span> <b>213</b></button>
+        </article>
+        <article class="news-item" data-tag="答疑">
+          <time datetime="2026-11-06">11-06</time>
+          <div>
+            <h3>常见问题汇总：入口加载缓慢怎么办</h3>
+            <p>加载缓慢多与本地网络环境相关。可按顺序排查网络连接、浏览器缓存与访问时段，三步覆盖大部分情况。</p>
+          </div>
+          <button class="like-btn" type="button" data-count="74"><span>♡</span> <b>74</b></button>
+        </article>
+        <article class="news-item" data-tag="公告">
+          <time datetime="2026-10-28">10-28</time>
+          <div>
+            <h3>入口核对清单增加版本号比对项</h3>
+            <p>自本月起，入口核对清单新增版本号比对环节，帮助用户更准确地确认 pc91cc官网入口的当前状态。</p>
+          </div>
+          <button class="like-btn" type="button" data-count="61"><span>♡</span> <b>61</b></button>
+        </article>
+        <article class="news-item" data-tag="指引">
+          <time datetime="2026-10-17">10-17</time>
+          <div>
+            <h3>桌面端书签管理建议</h3>
+            <p>建议将确认后的入口单独归入一个书签文件夹并标注核对日期，避免与历史链接混淆，保持 pc91cc官网入口的可复用性。</p>
+          </div>
+          <button class="like-btn" type="button" data-count="48"><span>♡</span> <b>48</b></button>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到相关条目，试试其它关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">pc91cc官网入口常见问题</h2>
+        <p>以下问题来自用户反馈的高频场景，答案以当前版本的访问说明为准。若仍未解决，可前往反馈通道补充信息。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">如何确认我访问的是真正的 pc91cc官网入口？<span class="chev">+</span></button>
+          <div class="ans"><p>从三处交叉核对：页面顶部的品牌标识、页面标题与版本信息、公告栏中的最近发布日期。三者与本门户公布的信息一致，即可判定为当前有效的 pc91cc官网入口。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">手机访问时页面显示不全，是入口问题吗？<span class="chev">+</span></button>
+          <div class="ans"><p>多数情况与浏览器渲染或缓存有关。建议先清理浏览器缓存并刷新，再确认是否为最新版本。若问题持续，请记录终端型号与错误提示，通过反馈通道提交，便于我们定位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">入口路径会频繁变动吗？<span class="chev">+</span></button>
+          <div class="ans"><p>入口路径长期保持固定。仅在确有需要时调整，且每次调整都会提前在资讯栏目发布公告，说明变更范围与生效时间，确保用户有足够时间更新已保存的信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">看到的“快捷入口”链接可以直接使用吗？<span class="chev">+</span></button>
+          <div class="ans"><p>不建议使用来源不明的跳转链接。pc91cc官网入口以本门户公布的路径为准，任何额外要求输入敏感信息的页面都与官方无关，请立即停止访问并向我们反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">反馈异常后多久能得到回应？<span class="chev">+</span></button>
+          <div class="ans"><p>反馈通道在工作日内的响应通常在数小时内完成，复杂问题会进入跟进流程并在资讯栏目同步进展。提交时附带终端类型、错误提示与发生时间，可显著提升处理效率。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="contactTitle">把入口信息留好，下次一步抵达</h2>
+          <p>pc91cc官网入口的访问说明会持续更新。你可以复制本页链接分享给需要的人，或收藏页面以便随时核对最新公告。</p>
+        </div>
+        <div class="hero-actions" style="margin-top:0">
+          <button class="btn btn-primary" type="button" id="copyBtn">复制本页链接</button>
+          <a class="btn btn-ghost" href="#guide">重新查看指引</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>pc91cc官网入口</h3>
+        <p>品牌官方门户，集中发布入口说明、版本公告与使用指引。信息以本页为准，帮助用户安全、准确地完成访问。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#services">核心服务</a></li>
+          <li><a href="#guide">访问指引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资讯与支持</h3>
+        <ul>
+          <li><a href="#news">入口资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">反馈通道</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li>仅通过官方公布的路径访问</li>
+          <li>定期核对入口版本信息</li>
+          <li>不向陌生页面提交敏感信息</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 pc91cc官网入口 · 品牌官方门户</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "pc91cc官网入口",
+      "url": "https://www.pc91cc.example/",
+      "description": "pc91cc官网入口官方门户，提供品牌介绍、访问指引、入口资讯与常见问题解答。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Brand",
+      "name": "pc91cc官网入口",
+      "description": "提供官方门户访问说明与信息发布的品牌，强调入口可识别性与访问安全。",
+      "slogan": "准确抵达官方门户的每一步"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('button');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('data-count', active ? n + 1 : n);
+      b.textContent = active ? n + 1 : n;
+      span.textContent = active ? '♥' : '♡';
+      showToast(active ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('.news-item');
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('siteSearch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tag = item.getAttribute('data-tag');
+      var text = item.textContent.toLowerCase();
+      var tagOk = currentFilter === 'all' || tag === currentFilter;
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    var kw = (searchInput.value || '').trim();
+    if(kw){
+      showToast('已完成站内筛选：' + kw);
+    } else {
+      showToast('请输入要搜索的关键词');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function ok(){ showToast('链接已复制，可分享给需要的人'); }
+    function fail(){ showToast('复制失败，请手动复制地址栏链接'); }
+    if(navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(url).then(ok).catch(fail);
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy') ? ok() : fail(); }
+      catch(err){ fail(); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  var topBtn = document.getElementById('topBtn');
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, { passive: true });
+})();
+</script>
+</body>
+</html>
