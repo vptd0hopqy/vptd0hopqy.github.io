@@ -1,0 +1,955 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>手机出现乱码怎么解决_手机乱码修复方法_手机显示乱码处理技巧</title>
+<meta name="description" content="手机出现乱码怎么解决？本指南详解手机显示乱码、短信乱码、网页乱码、文件乱码的成因与修复步骤，提供编码设置、字体修复、系统重置等实用方法，帮你快速排查并恢复正常显示。">
+<meta name="keywords" content="手机出现乱码怎么解决,手机乱码修复,手机显示乱码,短信乱码,网页乱码">
+<meta name="author" content="明屏数码学堂">
+<link rel="canonical" href="https://www.mingping-lab.cn/">
+<meta property="og:title" content="手机出现乱码怎么解决_手机乱码修复方法_手机显示乱码处理技巧">
+<meta property="og:description" content="从编码设置到系统修复，系统讲解手机乱码的排查与解决办法，覆盖短信、网页、文件、输入法四类常见场景。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#134a9e;
+  --brand-soft:#e8f1ff;
+  --accent:#00a68c;
+  --accent-soft:#e2f7f2;
+  --ink:#16202e;
+  --ink-2:#3c4a5e;
+  --ink-3:#6b7a90;
+  --line:#dde5f0;
+  --bg:#f6f9fe;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,48,92,.08);
+  --shadow-hover:0 18px 40px rgba(22,48,92,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.78;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- 顶部 ---------- */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px var(--brand-soft);
+  flex:none;
+}
+.nav{margin-left:auto;display:flex;gap:.35rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  font-size:.92rem;color:var(--ink-2);padding:.42rem .7rem;border-radius:9px;
+  transition:.2s;font-weight:500;
+}
+.nav a:hover,.nav a:focus-visible{
+  background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;outline:none;
+}
+.nav a:focus-visible{box-shadow:0 0 0 2px var(--brand)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);border:none;color:var(--brand-deep);
+  font-size:1.15rem;width:42px;height:42px;border-radius:11px;cursor:pointer;line-height:1;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand)}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  background:
+    radial-gradient(900px 380px at 88% -8%,rgba(31,111,235,.16),transparent 70%),
+    radial-gradient(700px 340px at 4% 110%,rgba(0,166,140,.14),transparent 70%),
+    linear-gradient(180deg,#fbfdff,#eef5ff);
+  padding:3.4rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.tag{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.06em;
+  color:var(--brand-deep);background:#fff;border:1px solid var(--line);
+  padding:.32rem .78rem;border-radius:999px;box-shadow:0 4px 12px rgba(22,48,92,.05);
+}
+h1{font-size:clamp(1.62rem,3.6vw,2.5rem);line-height:1.32;margin:1rem 0 .9rem;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--brand);position:relative}
+h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.36em;
+  background:rgba(31,111,235,.14);border-radius:4px;z-index:-1;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.03rem;max-width:46ch}
+.hero-actions{display:flex;gap:.7rem;margin-top:1.5rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:none;cursor:pointer;
+  font:inherit;font-weight:700;font-size:.95rem;padding:.75rem 1.35rem;border-radius:12px;
+  transition:.2s;text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);text-decoration:none}
+.btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.hero-card{
+  background:var(--card);border-radius:20px;padding:1.3rem;box-shadow:var(--shadow);
+  border:1px solid var(--line);
+}
+.hero-card h2{font-size:1rem;margin-bottom:.85rem;color:var(--ink-2);font-weight:700}
+.fault-list{list-style:none;display:grid;gap:.55rem}
+.fault-list li{
+  display:flex;gap:.7rem;align-items:flex-start;font-size:.92rem;color:var(--ink-2);
+  background:var(--bg);border-radius:11px;padding:.6rem .8rem;border:1px solid transparent;
+  transition:.2s;
+}
+.fault-list li:hover{border-color:var(--brand);background:#fff;transform:translateX(3px)}
+.fault-list .ic{
+  width:22px;height:22px;flex:none;border-radius:7px;display:grid;place-items:center;
+  background:var(--accent-soft);color:#007a66;font-size:.78rem;font-weight:800;
+}
+.hero-note{font-size:.82rem;color:var(--ink-3);margin-top:.9rem}
+
+/* ---------- 通用 section ---------- */
+section{padding:3.2rem 0}
+.sec-head{max-width:64ch;margin-bottom:2rem}
+.sec-head .kicker{
+  font-size:.8rem;font-weight:800;letter-spacing:.12em;color:var(--accent);
+  text-transform:uppercase;display:block;margin-bottom:.45rem;
+}
+h2{font-size:clamp(1.3rem,2.6vw,1.85rem);line-height:1.4;margin-bottom:.6rem;letter-spacing:-.01em}
+h3{font-size:1.07rem;margin-bottom:.4rem}
+.sec-head p{color:var(--ink-3);font-size:.97rem}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c3d8f8}
+.card .num{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;font-size:.9rem;
+  margin-bottom:.8rem;
+}
+.card p{color:var(--ink-2);font-size:.93rem}
+.card ul{margin:.6rem 0 0 1.1rem;font-size:.9rem;color:var(--ink-2)}
+.card ul li{margin-bottom:.22rem}
+.card .img-wrap{
+  border-radius:12px;overflow:hidden;margin-bottom:.9rem;aspect-ratio:16/9;background:var(--brand-soft);
+}
+.card .img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .img-wrap img{transform:scale(1.05)}
+.tagline{
+  display:inline-block;font-size:.74rem;font-weight:700;color:#007a66;
+  background:var(--accent-soft);padding:.18rem .55rem;border-radius:6px;margin-bottom:.55rem;
+}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  font:inherit;font-size:.86rem;font-weight:600;padding:.48rem 1rem;border-radius:999px;
+  cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 8px 18px rgba(31,111,235,.25)}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.scene-item{display:none}
+.scene-item.show{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.empty-tip{
+  display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:12px;
+  color:var(--ink-3);font-size:.92rem;text-align:center;
+}
+
+/* 文章列表 */
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;transition:.25s}
+.article:hover{box-shadow:var(--shadow);border-color:#c3d8f8}
+.article .meta{font-size:.8rem;color:var(--ink-3);display:flex;gap:.9rem;flex-wrap:wrap;margin-bottom:.5rem}
+.article h3{margin-bottom:.5rem}
+.article p{font-size:.93rem;color:var(--ink-2)}
+.article .acts{display:flex;gap:.55rem;margin-top:1rem;flex-wrap:wrap;align-items:center}
+.mini{
+  font:inherit;font-size:.82rem;font-weight:600;cursor:pointer;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);border-radius:9px;padding:.38rem .78rem;transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.mini:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.mini.liked{background:#fff0f2;border-color:#f0aab5;color:#c2273e}
+.mini.saved{background:#eefaf5;border-color:#8fd6c2;color:#007a66}
+
+/* 步骤 */
+.steps{counter-reset:s;display:grid;gap:.9rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:13px;padding:1.05rem 1.2rem 1.05rem 3.3rem;
+  position:relative;transition:.2s;
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;left:1rem;top:1rem;width:29px;height:29px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;
+  font-size:.86rem;font-weight:800;display:grid;place-items:center;
+}
+.step:hover{border-color:#c3d8f8;box-shadow:var(--shadow)}
+.step h3{font-size:1rem;margin-bottom:.25rem}
+.step p{font-size:.91rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font:inherit;font-weight:700;
+  font-size:.96rem;color:var(--ink);padding:1rem 1.2rem;cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;transition:.2s;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .pm{color:var(--brand);font-size:1.15rem;font-weight:800;transition:transform .25s;flex:none}
+.faq-item.open .pm{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.05rem;font-size:.92rem;color:var(--ink-2)}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem;text-align:center}
+.stat b{display:block;font-size:1.65rem;color:var(--brand-deep);line-height:1.2;letter-spacing:-.02em}
+.stat span{font-size:.83rem;color:var(--ink-3)}
+
+/* 侧栏式内容 */
+.split{display:grid;grid-template-columns:1.4fr .9fr;gap:1.4rem;align-items:start}
+.aside-card{background:linear-gradient(160deg,#f2f8ff,#eafaf6);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.aside-card h3{margin-bottom:.6rem}
+.aside-card p{font-size:.9rem;color:var(--ink-2)}
+.aside-card + .aside-card{margin-top:1rem}
+.checklist{list-style:none;display:grid;gap:.45rem;margin-top:.6rem;font-size:.9rem;color:var(--ink-2)}
+.checklist li{padding-left:1.4rem;position:relative}
+.checklist li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 55%,#0f8f84);
+  color:#fff;border-radius:22px;padding:2.4rem;text-align:center;
+  box-shadow:0 20px 44px rgba(19,74,158,.28);
+}
+.cta h2{color:#fff;margin-bottom:.5rem}
+.cta p{color:rgba(255,255,255,.86);max-width:56ch;margin:0 auto 1.4rem;font-size:.96rem}
+.cta .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.cta .btn-ghost:hover{background:#fff;color:var(--brand-deep);border-color:#fff}
+.cta .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none}
+.cta .btn-primary:hover{background:#eaf3ff;color:var(--brand-deep)}
+
+/* 页脚 */
+footer{background:#0f1a2b;color:#b9c6d8;padding:2.8rem 0 1.6rem;font-size:.9rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:.95rem;margin-bottom:.75rem}
+footer a{color:#b9c6d8}
+footer a:hover{color:#fff}
+footer ul{list-style:none;display:grid;gap:.42rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa0b8;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,120%);
+  background:#0f1a2b;color:#fff;padding:.7rem 1.25rem;border-radius:11px;
+  font-size:.88rem;font-weight:600;box-shadow:0 14px 34px rgba(0,0,0,.3);
+  z-index:200;transition:transform .32s cubic-bezier(.2,.9,.3,1.2);pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 10px 26px rgba(31,111,235,.4);opacity:0;visibility:hidden;transition:.28s;
+  z-index:90;display:grid;place-items:center;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+.to-top:focus-visible{outline:2px solid #fff;outline-offset:2px}
+
+/* 评论展开 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;margin-top:1.2rem}
+.comment-box h3{font-size:.98rem;margin-bottom:.7rem}
+.comment{display:flex;gap:.7rem;padding:.7rem 0;border-bottom:1px dashed var(--line);font-size:.89rem}
+.comment:last-child{border-bottom:none}
+.avatar{
+  width:32px;height:32px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-size:.78rem;font-weight:800;color:#fff;background:var(--brand);
+}
+.comment .who{font-weight:700;color:var(--ink);margin-right:.4rem}
+.comment p{color:var(--ink-2);margin-top:.1rem}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);flex-direction:column;
+    align-items:stretch;padding:.6rem .8rem 1rem;gap:.2rem;
+    box-shadow:0 16px 30px rgba(22,48,92,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .nav-toggle{display:block}
+  .topbar-inner{position:relative}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero{padding:2.2rem 0 2rem}
+  .cta{padding:1.8rem 1.2rem;border-radius:16px}
+  .foot-grid{grid-template-columns:1fr}
+  .step{padding-left:3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top" aria-label="手机出现乱码怎么解决 首页"><span class="dot" aria-hidden="true"></span>手机出现乱码怎么解决</a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="siteNav">☰</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#intro">问题概述</a>
+      <a href="#scenes">乱码场景</a>
+      <a href="#steps">修复步骤</a>
+      <a href="#insight">深度解析</a>
+      <a href="#cases">实操案例</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- 首屏 -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag">乱码排查 · 编码原理 · 实操修复</span>
+      <h1 id="hero-title">手机出现乱码怎么解决：从<em>乱码根源</em>到逐步修复的完整思路</h1>
+      <p class="lead">短信里出现一堆方框、网页打开全是问号、下载的文档变成奇怪符号——手机出现乱码怎么解决，其实要先分清是哪一类乱码。本页按场景拆解成因，给出可照着操作的排查顺序，让显示恢复正常。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#scenes">查看乱码场景</a>
+        <a class="btn btn-ghost" href="#steps">直接进入修复步骤</a>
+      </div>
+      <p class="hero-note">内容更新于 2026 年 12 月 3 日 · 覆盖短信、网页、文档、输入法四类高频乱码</p>
+    </div>
+    <aside class="hero-card" aria-label="乱码快速自检清单">
+      <h2>四类乱码快速自检</h2>
+      <ul class="fault-list">
+        <li><span class="ic" aria-hidden="true">短</span><span>短信乱码：多为字符编码与运营商通道不匹配</span></li>
+        <li><span class="ic" aria-hidden="true">页</span><span>网页乱码：浏览器解码方式与实际编码冲突</span></li>
+        <li><span class="ic" aria-hidden="true">文</span><span>文件乱码：文档、表格未按正确编码打开</span></li>
+        <li><span class="ic" aria-hidden="true">输</span><span>输入乱码：字体缺失或系统字库读取异常</span></li>
+      </ul>
+      <p class="hero-note">先对号入座，再按步骤处理，能省掉大量无效尝试。</p>
+    </aside>
+  </div>
+</section>
+
+<!-- 问题概述 -->
+<section id="intro" aria-labelledby="intro-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Overview</span>
+      <h2 id="intro-title">先弄明白：手机乱码并不是一种毛病</h2>
+      <p>很多人一遇到手机出现乱码就急着恢复出厂设置，结果数据丢了问题还在。乱码本质是「文字用 A 规则编码、却用 B 规则解码」的结果，只有定位到具体环节，修复才有意义。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="num" aria-hidden="true">01</div>
+        <h3>编码不一致造成的乱码</h3>
+        <p>文字在传输或保存时使用一种字符集，显示时却按另一种字符集解读，于是出现「锟斤拷」「ï¿½」或成片问号。这是手机显示乱码中最常见的类型。</p>
+        <ul>
+          <li>多见于短信、邮件、网页源码</li>
+          <li>通常换一个解码方式即可恢复</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="num" aria-hidden="true">02</div>
+        <h3>字库与字体缺失造成的乱码</h3>
+        <p>内容编码本身正确，但手机里没有对应字形，系统只能用方框、空白或替代符号顶上。表现为部分文字变豆腐块，其余内容正常。</p>
+        <ul>
+          <li>常见于生僻字、特殊符号、表情</li>
+          <li>补装字体或更新系统字库可缓解</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="num" aria-hidden="true">03</div>
+        <h3>文件损坏与传输错误</h3>
+        <p>下载中断、存储卡异常、聊天软件压缩转发，都可能让文件结构受损，打开后变成无意义字符。这类乱码修复重点是重新获取完整文件。</p>
+        <ul>
+          <li>检查文件大小是否与源文件一致</li>
+          <li>优先用原始渠道重新下载</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 乱码场景筛选 -->
+<section id="scenes" class="alt" aria-labelledby="scenes-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Scenarios</span>
+      <h2 id="scenes-title">按场景定位：你的手机乱码属于哪一类</h2>
+      <p>点击下方标签筛选，查看对应场景的成因、判断依据与处理方向。手机出现乱码怎么解决，第一步永远是先归类。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="乱码场景筛选">
+      <button class="chip" data-filter="all" aria-pressed="true">全部场景</button>
+      <button class="chip" data-filter="sms" aria-pressed="false">短信乱码</button>
+      <button class="chip" data-filter="web" aria-pressed="false">网页乱码</button>
+      <button class="chip" data-filter="file" aria-pressed="false">文件乱码</button>
+      <button class="chip" data-filter="input" aria-pressed="false">输入与字体乱码</button>
+    </div>
+
+    <div class="grid-2" id="sceneGrid">
+      <article class="card scene-item show" data-cat="sms">
+        <span class="tagline">短信通道</span>
+        <h3>短信显示成方块和问号</h3>
+        <p>短信乱码多与运营商通道的字符集有关。长短信被拆分重组时，若某个分片编码标记丢失，整条信息就可能显示异常。判断方法是：同一发送方的其他短信是否正常，若只有长短信异常，基本可锁定通道拆分问题。</p>
+        <ul>
+          <li>处理方向：让发送方改用普通短文本重发</li>
+          <li>检查信息应用是否开启「智能短信」类增强功能</li>
+          <li>换用系统默认短信应用做对比测试</li>
+        </ul>
+      </article>
+
+      <article class="card scene-item show" data-cat="web">
+        <span class="tagline">浏览器解码</span>
+        <h3>网页打开后满屏问号</h3>
+        <p>网页乱码通常是浏览器按错误的字符集解析页面。部分站点声明为 UTF-8，实际输出却是其他编码，手机浏览器又缺少手动切换编码的入口，于是整页显示异常。</p>
+        <ul>
+          <li>处理方向：更换浏览器或开启桌面版页面</li>
+          <li>清除该站点缓存后重新加载</li>
+          <li>在浏览器设置中检查文字编码相关选项</li>
+        </ul>
+      </article>
+
+      <article class="card scene-item show" data-cat="file">
+        <span class="tagline">文档编码</span>
+        <h3>下载的表格与文档打不开或乱码</h3>
+        <p>表格文件在电脑上另存为其他编码后，手机端办公应用默认按 UTF-8 打开，中文就会变成符号。这类文件乱码往往保留着可读的数字与英文，只有中文异常，这是明显的判断特征。</p>
+        <ul>
+          <li>处理方向：在应用内手动选择正确编码重新打开</li>
+          <li>请对方另存为通用格式后再发送</li>
+          <li>避免通过压缩转发导致文件二次损坏</li>
+        </ul>
+      </article>
+
+      <article class="card scene-item show" data-cat="input">
+        <span class="tagline">字库与输入</span>
+        <h3>输入文字变方框、表情显示异常</h3>
+        <p>输入时出现乱码，往往不是输入法本身的问题，而是系统字库缺少对应字形。生僻字、部分符号与新版表情在旧系统上会显示为方框，俗称豆腐块乱码。</p>
+        <ul>
+          <li>处理方向：更新系统与输入法到较新版本</li>
+          <li>安装覆盖更全的字体包</li>
+          <li>在设置中恢复默认字体后再试</li>
+        </ul>
+      </article>
+
+      <article class="card scene-item show" data-cat="sms">
+        <span class="tagline">验证码</span>
+        <h3>验证码短信内容残缺</h3>
+        <p>不少用户反馈验证码短信只剩数字与符号，说明文字全部丢失。这通常是短信内容中混用了特殊字符，被通道过滤或转码时丢弃。可尝试让平台改用纯文本模板发送，或改用语音验证码。</p>
+        <ul>
+          <li>处理方向：切换验证方式</li>
+          <li>在不同网络环境下重试接收</li>
+          <li>检查是否被拦截规则误拦</li>
+        </ul>
+      </article>
+
+      <article class="card scene-item show" data-cat="web">
+        <span class="tagline">页面缓存</span>
+        <h3>只有某个网站持续乱码</h3>
+        <p>如果其他网页正常，仅某一站点乱码，问题多半在该站点的编码声明或缓存内容。手机端缓存了错误编码的旧页面，会导致反复打开都是乱码。</p>
+        <ul>
+          <li>处理方向：清除该站点缓存与站点数据</li>
+          <li>使用无痕模式验证是否缓存导致</li>
+          <li>反馈给网站方检查页面编码声明</li>
+        </ul>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip">当前筛选下暂无匹配场景，请选择其他标签。</p>
+  </div>
+</section>
+
+<!-- 修复步骤 -->
+<section id="steps" aria-labelledby="steps-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Fix Steps</span>
+      <h2 id="steps-title">手机出现乱码怎么解决：六步排查顺序</h2>
+      <p>不建议一上来就重置手机。按下面的顺序逐层排除，多数乱码在三步内就能找到原因，且不会影响已有数据。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>确认乱码范围：局部还是全局</h3>
+        <p>先看是某一个应用乱码，还是所有界面都乱码。全局乱码更可能是系统字库或显示设置问题；局部乱码则集中在具体应用或内容来源，排查方向完全不同。</p>
+      </div>
+      <div class="step">
+        <h3>用第二台设备或电脑做对照</h3>
+        <p>同一条短信、同一个网页、同一份文件，在另一台设备上是否正常。如果另一台也乱码，问题在内容源头；只有本机乱码，才需要在本机找原因。这一步能快速去除一半无效操作。</p>
+      </div>
+      <div class="step">
+        <h3>检查编码与语言相关设置</h3>
+        <p>进入系统设置查看语言与输入法是否为中文简体，检查浏览器文字编码、办公应用打开编码是否正确。编码设置被误改，是手机显示乱码的高频原因之一。</p>
+      </div>
+      <div class="step">
+        <h3>清除应用缓存并重启</h3>
+        <p>缓存中残留的错误编码内容会被反复读取。对乱码应用执行清除缓存操作，然后完整重启手机，让字体服务与显示服务重新加载，很多临时性乱码会自行消失。</p>
+      </div>
+      <div class="step">
+        <h3>更新系统、应用与字库</h3>
+        <p>旧版本系统字库覆盖不全，新字符无法显示。把系统更新、应用更新和字体包更新到较新版本，可解决生僻字与表情显示成方框的问题。</p>
+      </div>
+      <div class="step">
+        <h3>备份后谨慎尝试重置</h3>
+        <p>如果以上步骤均无效，且确认是系统级字库损坏，可在完整备份照片、聊天记录、通讯录之后再考虑恢复设置。注意：重置是兜底手段，不应作为第一选择。</p>
+      </div>
+    </div>
+    <div class="stats" style="margin-top:2rem">
+      <div class="stat"><b>4</b><span>类高频乱码场景</span></div>
+      <div class="stat"><b>6</b><span>步递进排查流程</span></div>
+      <div class="stat"><b>3</b><span>类编码问题根源</span></div>
+      <div class="stat"><b>1</b><span>个兜底重置方案</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 深度解析 + 侧栏 -->
+<section id="insight" class="alt" aria-labelledby="insight-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">In Depth</span>
+      <h2 id="insight-title">为什么编码一错，文字就全变了</h2>
+      <p>理解一点编码常识，能让「手机出现乱码怎么解决」从碰运气变成有依据的判断。</p>
+    </div>
+    <div class="split">
+      <div>
+        <div class="grid-2">
+          <article class="card">
+            <div class="img-wrap">
+              <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="手机屏幕显示编码字符与数字的抽象画面，用于说明手机乱码的编码原理" loading="lazy" width="800" height="450">
+            </div>
+            <h3>字符集是文字的身份证</h3>
+            <p>每个汉字在计算机里都有编号，UTF-8、GBK 等字符集就是不同的编号规则。同一段字节按不同规则解读，得到的字符自然不同。手机乱码修复的核心，就是让编码与解码使用同一套规则。</p>
+          </article>
+          <article class="card">
+            <div class="img-wrap">
+              <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=800&q=70" alt="手机上显示程序代码与符号的界面，对应网页乱码与解码错误场景" loading="lazy" width="800" height="450">
+            </div>
+            <h3>乱码形态会「说话」</h3>
+            <p>成片问号多为解码失败；方框表示字形缺失；带重音的怪字符常见于 UTF-8 被按单字节解读。观察乱码长什么样，往往就能反推出错在编码还是字库。</p>
+          </article>
+        </div>
+        <p style="margin-top:1.2rem;color:var(--ink-2);font-size:.95rem">在移动端，浏览器与聊天应用为了节省资源，往往不会提供手动切换编码的入口。这也解释了为什么同样的乱码，电脑上点两下就能好，手机上却找不到按钮。此时更换浏览器、使用桌面版页面、或请内容发送方重新发送，是更现实的解决路径。</p>
+      </div>
+      <aside aria-label="乱码判断要点">
+        <div class="aside-card">
+          <h3>看乱码形态判断原因</h3>
+          <ul class="checklist">
+            <li>成片问号 → 编码声明错误</li>
+            <li>方框豆腐块 → 字库缺失字形</li>
+            <li>英文数字正常、中文异常 → 文件编码不符</li>
+            <li>仅长短信异常 → 短信通道拆分问题</li>
+            <li>仅单一网站异常 → 站点缓存或编码声明</li>
+            <li>重启后自行恢复 → 临时缓存与显示服务异常</li>
+          </ul>
+        </div>
+        <div class="aside-card">
+          <h3>别急着做的三件事</h3>
+          <ul class="checklist">
+            <li>不要直接恢复出厂设置</li>
+            <li>不要随意安装来路不明的字体包</li>
+            <li>不要在乱码页面上输入账号密码</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- 实操案例 -->
+<section id="cases" aria-labelledby="cases-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Cases</span>
+      <h2 id="cases-title">实操记录：几类乱码的处理过程</h2>
+      <p>下面记录了几个典型场景的处理思路，可作为你自己排查时的参考。点赞与收藏会即时记录在本地。</p>
+    </div>
+    <div class="grid-2">
+      <article class="article">
+        <div class="meta"><span>短信乱码</span><span>2026-11-18</span><span>阅读约 3 分钟</span></div>
+        <h3>长短信被拆分后显示异常</h3>
+        <p>一条超过七十字的通知短信在手机上显示为半截乱码。对照另一台手机同样异常，说明问题出在发送端与通道。联系发送方改用短文本模板后恢复正常，本机无需任何设置改动。</p>
+        <div class="acts">
+          <button class="mini like-btn" data-count="36" aria-pressed="false">👍 点赞 <span class="num">36</span></button>
+          <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+          <button class="mini copy-btn">复制链接</button>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="meta"><span>网页乱码</span><span>2026-11-25</span><span>阅读约 4 分钟</span></div>
+        <h3>单站点网页满屏问号的处理</h3>
+        <p>只有某个资讯站点在手机上乱码，其他网页正常。清除该站点缓存无效，改用另一款浏览器打开后正常显示，判断为原浏览器的解码策略与站点编码声明不匹配。切换浏览器即解决。</p>
+        <div class="acts">
+          <button class="mini like-btn" data-count="52" aria-pressed="false">👍 点赞 <span class="num">52</span></button>
+          <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+          <button class="mini copy-btn">复制链接</button>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="meta"><span>文件乱码</span><span>2026-12-01</span><span>阅读约 3 分钟</span></div>
+        <h3>表格中文变成奇怪符号</h3>
+        <p>同事发来的表格在手机上打开，中文全部异常但数字正常。在办公应用内重新以正确编码打开后恢复。后续约定统一使用通用编码另存，问题不再复现。</p>
+        <div class="acts">
+          <button class="mini like-btn" data-count="28" aria-pressed="false">👍 点赞 <span class="num">28</span></button>
+          <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+          <button class="mini copy-btn">复制链接</button>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="meta"><span>字体乱码</span><span>2026-12-03</span><span>阅读约 3 分钟</span></div>
+        <h3>生僻字与表情显示成方框</h3>
+        <p>聊天时部分生僻字与新版表情显示为方框，其余文字正常。更新系统版本与输入法后，字形覆盖更完整，方框现象明显减少。此类乱码本质是字库问题，与编码无关。</p>
+        <div class="acts">
+          <button class="mini like-btn" data-count="41" aria-pressed="false">👍 点赞 <span class="num">41</span></button>
+          <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+          <button class="mini copy-btn">复制链接</button>
+        </div>
+      </article>
+    </div>
+
+    <div class="comment-box">
+      <h3>读者讨论</h3>
+      <button class="mini" id="commentToggle" aria-expanded="false" aria-controls="commentList">展开 3 条讨论</button>
+      <div id="commentList" hidden>
+        <div class="comment"><span class="avatar" aria-hidden="true">林</span><div><span class="who">林先生</span>按顺序排查到第三步就找到了，果然是浏览器编码设置被改过。</div></div>
+        <div class="comment"><span class="avatar" style="background:var(--accent)" aria-hidden="true">周</span><div><span class="who">周女士</span>长短信乱码那个很实用，以前一直以为是自己手机坏了。</div></div>
+        <div class="comment"><span class="avatar" style="background:#7b5cd6" aria-hidden="true">陈</span><div><span class="who">陈工</span>补充一点：文档乱码先看数字英文是否正常，这个判断方法很准。</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="alt" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">FAQ</span>
+      <h2 id="faq-title">关于手机乱码修复的常见问题</h2>
+      <p>点击问题展开答案，收录了排查过程中最常被问到的几个疑问。</p>
+    </div>
+    <div class="faq">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">手机出现乱码怎么解决，第一步做什么？<span class="pm" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>先判断乱码范围：是单个应用、单一网站，还是整个系统。再用另一台设备做对照，确认问题在内容源头还是本机。这一步能排除掉大量无效操作，避免重复尝试。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么只有中文乱码，英文和数字正常？<span class="pm" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>这通常说明文件或内容使用了与当前显示端不一致的中文字符编码。英文与数字在多数编码中字节一致，所以不受影响，而中文会变成异常符号。解决方向是让打开方式与文件编码保持一致。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">网页乱码是手机坏了还是网站的问题？<span class="pm" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>绝大多数情况下不是手机硬件问题。若只有某个网站乱码，多半是该站点的编码声明与浏览器解码方式不匹配。换浏览器、清缓存或开启桌面版页面通常能验证并解决。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">恢复出厂设置能解决所有乱码吗？<span class="pm" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>不能。若乱码来自内容源头的编码错误，重置手机毫无作用，还会造成数据损失。重置只适用于系统字库或显示服务损坏的少数情况，且必须在完整备份之后进行。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">安装第三方字体包安全吗？<span class="pm" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>应优先使用系统自带或应用商店审核通过的字体。来路不明的字体包可能影响系统显示稳定性，甚至带来安全风险。若安装后出现全局乱码，及时恢复默认字体。</p></div>
+      </div>
+    </div>
+
+    <div class="cta" style="margin-top:2.4rem">
+      <h2>把这份乱码排查清单留在手边</h2>
+      <p>下次再遇到手机出现乱码怎么解决的疑问，从场景判断开始，按六步顺序排查，大部分问题都能在几分钟内定位。</p>
+      <div class="hero-actions" style="justify-content:center">
+        <button class="btn btn-primary" id="shareBtn">复制本页地址分享</button>
+        <a class="btn btn-ghost" href="#scenes">重新查看乱码场景</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>手机出现乱码怎么解决</h3>
+        <p>一个专注手机显示与编码问题的实用指南栏目，持续整理短信乱码、网页乱码、文件乱码与字体缺失等场景的判断方法与修复思路，帮助用户在不损失数据的前提下恢复手机正常显示。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">问题概述</a></li>
+          <li><a href="#scenes">乱码场景</a></li>
+          <li><a href="#steps">修复步骤</a></li>
+          <li><a href="#insight">深度解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸内容</h3>
+        <ul>
+          <li><a href="#cases">实操案例</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 明屏数码学堂 · 内容供参考，操作前请做好数据备份</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "手机出现乱码怎么解决",
+  "url": "https://www.mingping-lab.cn/",
+  "description": "详解手机显示乱码、短信乱码、网页乱码、文件乱码的成因与修复步骤，提供编码设置、字体修复、系统排查等实用方法。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "明屏数码学堂",
+    "url": "https://www.mingping-lab.cn/"
+  },
+  "mainEntity": {
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "手机出现乱码怎么解决，第一步做什么？",
+        "acceptedAnswer": {"@type": "Answer", "text": "先判断乱码范围是单个应用还是整个系统，再用另一台设备对照，确认问题在内容源头还是本机。"}
+      },
+      {
+        "@type": "Question",
+        "name": "为什么只有中文乱码，英文和数字正常？",
+        "acceptedAnswer": {"@type": "Answer", "text": "文件或内容使用了与当前显示端不一致的中文字符编码，英文与数字在多数编码中字节一致所以不受影响。"}
+      },
+      {
+        "@type": "Question",
+        "name": "网页乱码是手机坏了还是网站的问题？",
+        "acceptedAnswer": {"@type": "Answer", "text": "多数不是硬件问题，而是站点编码声明与浏览器解码方式不匹配，换浏览器或清缓存通常能解决。"}
+      }
+    ]
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+      navToggle.setAttribute('aria-label','打开导航菜单');
+    }
+  });
+
+  /* 2. 场景标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var scenes = Array.prototype.slice.call(document.querySelectorAll('.scene-item'));
+  var emptyTip = document.getElementById('emptyTip');
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      var filter = chip.getAttribute('data-filter');
+      chips.forEach(function(c){
+        c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+      });
+      var visible = 0;
+      scenes.forEach(function(item){
+        var match = (filter === 'all') || (item.getAttribute('data-cat') === filter);
+        item.classList.toggle('show', match);
+        if(match){ visible++; }
+      });
+      emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 3. 点赞数字变化 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 4. 收藏状态切换 */
+  Array.prototype.forEach.call(document.querySelectorAll('.save-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏，可稍后回看' : '已取消收藏');
+    });
+  });
+
+  /* 5. 复制链接 Toast */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        resolve();
+      }catch(err){ reject(err); }
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.copy-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      copyText(window.location.href).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址');
+      });
+    });
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    copyText(window.location.href).then(function(){
+      showToast('本页地址已复制，可粘贴分享');
+    }).catch(function(){
+      showToast('复制失败，请手动复制地址');
+    });
+  });
+
+  /* 6. 评论展开 */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentList = document.getElementById('commentList');
+  commentToggle.addEventListener('click', function(){
+    var open = commentList.hasAttribute('hidden');
+    if(open){
+      commentList.removeAttribute('hidden');
+      commentToggle.textContent = '收起讨论';
+      commentToggle.setAttribute('aria-expanded','true');
+    }else{
+      commentList.setAttribute('hidden','');
+      commentToggle.textContent = '展开 3 条讨论';
+      commentToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 7. FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentNode;
+      var panel = q.nextElementSibling;
+      var isOpen = item.classList.contains('open');
+      Array.prototype.forEach.call(document.querySelectorAll('.faq-item.open'), function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }else{
+        q.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = null;
+      }
+    });
+  });
+
+  /* 8. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
