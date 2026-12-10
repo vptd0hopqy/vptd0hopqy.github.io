@@ -1,0 +1,709 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自愈抠桨出白mv | 静水自愈影像工作室</title>
+<meta name="description" content="自愈抠桨出白mv 是静水自愈影像工作室打造的疗愈系影像作品，用桨声、留白与呼吸节奏，帮助都市人找回内在平静。">
+<meta name="keywords" content="自愈抠桨出白mv, 自愈影像, 静水桨声, 留白短片, 疗愈视频">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="自愈抠桨出白mv | 静水自愈影像工作室">
+<meta property="og:description" content="以桨声与留白构成的自愈影像作品，记录水面上被慢慢放下的情绪。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2f5d62">
+<link rel="canonical" href="https://example.com/zihuo-qiaojiang-chubai-mv">
+<style>
+:root{
+  --brand:#2f5d62;
+  --brand-deep:#1d3f43;
+  --brand-soft:#8fb9b1;
+  --accent:#d9a05b;
+  --bg:#f4f6f3;
+  --bg-alt:#e7eeea;
+  --ink:#1f2b2c;
+  --ink-soft:#4c5d5e;
+  --line:#cdd9d4;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(29,63,67,.12);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);outline:2px solid var(--accent);outline-offset:3px;border-radius:4px;}
+h1,h2,h3{line-height:1.35;color:var(--brand-deep);margin:0 0 .5em;}
+h2{font-size:clamp(1.4rem,3vw,2rem);}
+h3{font-size:clamp(1.1rem,2.2vw,1.3rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1140px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:200;}
+.skip:focus{left:0;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(244,246,243,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0;gap:1rem;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.05rem;color:var(--brand-deep);}
+.logo .mark{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,var(--brand-soft),var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;letter-spacing:.05em;
+}
+nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;}
+nav a{font-size:.95rem;color:var(--ink-soft);padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s;}
+nav a:hover,nav a:focus-visible{color:var(--brand-deep);border-bottom-color:var(--accent);}
+.nav-actions{display:flex;align-items:center;gap:.6rem;}
+.btn{
+  display:inline-block;border:1px solid var(--brand);background:var(--brand);color:#fff;
+  padding:.5rem 1.1rem;border-radius:999px;font-size:.9rem;cursor:pointer;transition:.22s;
+}
+.btn:hover,.btn:focus-visible{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff;transform:translateY(-1px);}
+.btn.ghost{background:transparent;color:var(--brand-deep);}
+.btn.ghost:hover,.btn.ghost:focus-visible{background:var(--brand);color:#fff;}
+.menu-toggle{display:none;background:transparent;border:1px solid var(--line);border-radius:8px;padding:.45rem .7rem;cursor:pointer;font-size:1rem;color:var(--brand-deep);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#e7eeea 0%,#d6e4de 55%,#c2d6cf 100%);
+  padding:clamp(2.6rem,7vw,5.5rem) 0 clamp(2.4rem,6vw,4.5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:2rem;align-items:center;}
+.hero h1{font-size:clamp(1.9rem,5.2vw,3.2rem);letter-spacing:.02em;}
+.hero .lead{font-size:clamp(1rem,2vw,1.12rem);color:var(--ink-soft);max-width:46ch;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;list-style:none;padding:0;}
+.hero-tags li{background:rgba(255,255,255,.7);border:1px solid var(--line);padding:.25rem .8rem;border-radius:999px;font-size:.85rem;color:var(--brand-deep);}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:calc(var(--radius) + 6px);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%;}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-soft);margin-top:.6rem;text-align:right;}
+.ripple{
+  position:absolute;right:-40px;bottom:-40px;width:180px;height:180px;border-radius:50%;
+  border:2px solid rgba(47,93,98,.18);pointer-events:none;
+}
+.ripple::after{content:"";position:absolute;inset:22px;border-radius:50%;border:2px solid rgba(47,93,98,.12);}
+
+/* sections */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0;}
+.sec-head{max-width:62ch;margin-bottom:1.8rem;}
+.sec-head .kicker{display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--brand);text-transform:uppercase;margin-bottom:.5rem;}
+.sec-head p{color:var(--ink-soft);margin:0;}
+
+.alt{background:var(--bg-alt);}
+
+/* story */
+.story-grid{display:grid;grid-template-columns:1fr;gap:2rem;align-items:start;}
+.story-media img{border-radius:var(--radius);box-shadow:var(--shadow);object-fit:cover;aspect-ratio:4/3;width:100%;}
+.quote{
+  border-left:4px solid var(--accent);
+  padding:.4rem 0 .4rem 1.1rem;margin:1.4rem 0;
+  color:var(--brand-deep);font-size:1.05rem;font-style:normal;
+}
+
+/* cards */
+.cards{display:grid;grid-template-columns:1fr;gap:1.2rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-soft);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.35rem;}
+.card-body p{color:var(--ink-soft);font-size:.94rem;flex:1;}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.4rem;}
+.tag{background:var(--bg-alt);color:var(--brand-deep);border-radius:999px;padding:.15rem .65rem;font-size:.78rem;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.87rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-soft);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-status{font-size:.85rem;color:var(--ink-soft);margin-left:auto;}
+
+/* news list */
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem;}
+.news-list li{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;transition:border-color .2s,transform .2s;
+  display:grid;gap:.3rem;
+}
+.news-list li:hover{border-color:var(--brand-soft);transform:translateX(3px);}
+.news-date{font-size:.8rem;color:var(--accent);letter-spacing:.05em;}
+.news-list h3{font-size:1.02rem;margin:0;}
+.news-list p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;}
+.stat{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center;}
+.stat strong{display:block;font-size:clamp(1.5rem,4vw,2.1rem);color:var(--brand);line-height:1.2;}
+.stat span{font-size:.86rem;color:var(--ink-soft);}
+
+/* faq */
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--accent);}
+.faq-q .icon{transition:transform .25s;color:var(--brand-soft);font-weight:700;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;color:var(--ink-soft);font-size:.94rem;}
+
+/* interaction bar */
+.act-bar{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem;align-items:center;}
+.act{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border:1px solid var(--line);background:var(--white);color:var(--brand-deep);
+  padding:.5rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--brand-soft);background:var(--bg-alt);}
+.act.liked{background:var(--brand);border-color:var(--brand);color:#fff;}
+.act.saved{background:var(--accent);border-color:var(--accent);color:#fff;}
+
+/* footer */
+footer.site{background:var(--brand-deep);color:#d7e5e0;padding:clamp(2.2rem,5vw,3.4rem) 0 1.6rem;}
+footer.site a{color:#d7e5e0;}
+footer.site a:hover,footer.site a:focus-visible{color:var(--accent);}
+.foot-grid{display:grid;grid-template-columns:1fr;gap:1.8rem;}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem;}
+.foot-brand p{font-size:.9rem;color:#b9cec9;max-width:38ch;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;color:#a8c0bb;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:300;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;background:rgba(20,32,33,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:250;
+}
+.modal.show{display:flex;}
+.modal-box{
+  background:var(--white);border-radius:var(--radius);padding:1.6rem;max-width:480px;width:100%;
+  box-shadow:var(--shadow);max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin-top:0;}
+.modal-close{margin-top:1rem;}
+
+/* back to top */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+
+@media (min-width:640px){
+  .cards{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(4,1fr);}
+}
+@media (min-width:768px){
+  .hero-grid{grid-template-columns:1.05fr .95fr;}
+  .story-grid{grid-template-columns:1.1fr .9fr;}
+  .foot-grid{grid-template-columns:1.4fr 1fr 1fr;}
+}
+@media (max-width:767px){
+  nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:.8rem 0;box-shadow:var(--shadow);}
+  nav.open{display:block;}
+  nav ul{flex-direction:column;gap:0;padding:0 4vw;}
+  nav li{border-bottom:1px solid var(--line);}
+  nav a{display:block;padding:.8rem 0;}
+  .menu-toggle{display:inline-block;}
+  .nav-actions .btn.hide-mobile{display:none;}
+}
+@media (min-width:1024px){
+  .cards{grid-template-columns:repeat(3,1fr);}
+  .news-list{grid-template-columns:repeat(2,1fr);}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="静水自愈影像工作室 首页">
+      <span class="mark" aria-hidden="true">静</span>
+      <span>静水自愈影像工作室</span>
+    </a>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">作品缘起</a></li>
+        <li><a href="#scenes">画面章节</a></li>
+        <li><a href="#library">影像档案</a></li>
+        <li><a href="#journal">观察笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn ghost hide-mobile" href="#library">浏览档案</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title">自愈抠桨出白mv</h1>
+        <p class="lead">一部以桨声为节拍、以留白为呼吸的疗愈影像作品。镜头跟着一叶小舟滑过清晨的水面，把挤压在胸口的杂音一点点抠掉，只留下干净的白与缓慢的绿。</p>
+        <ul class="hero-tags">
+          <li>静水疗愈系</li>
+          <li>桨声收音</li>
+          <li>留白叙事</li>
+          <li>低饱和影像</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn" href="#scenes">看画面章节</a>
+          <a class="btn ghost" href="#story">读创作缘起</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=70" alt="清晨湖面上一叶小舟留下的桨痕，对应自愈抠桨出白mv 的开场画面" loading="eager" width="1200" height="825">
+        <figcaption>开场镜头：天色未亮透，桨叶第一次入水。</figcaption>
+        <span class="ripple" aria-hidden="true"></span>
+      </figure>
+    </div>
+  </section>
+
+  <section id="story" class="reveal" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">作品缘起</span>
+        <h2 id="story-title">为什么叫「自愈抠桨出白」</h2>
+        <p>自愈不是把问题藏起来，而是把多余的重量轻轻抠掉；抠桨指的是重复、单调却有效的划动；出白则是画面和心绪一同回到最干净的底色。</p>
+      </div>
+      <div class="story-grid">
+        <div>
+          <p>静水自愈影像工作室把这部作品定位为「可以反复观看的呼吸练习」。整支 MV 没有一句台词，只有水声、木桨与船舷的摩擦声，以及偶尔掠过的鸟鸣。创作者在拍摄手记里写道：当人长时间处在信息密度过高的环境里，最先失去的是对微小节奏的感知，而划桨恰好是一种可以被身体记住的节奏。</p>
+          <p>所谓自愈抠桨出白mv，核心并不在宏大的风景，而在那些被反复特写的日常动作：手掌收紧木柄、桨叶切入水面、水珠沿桨身滑落、船尾拖出一道慢慢合拢的尾迹。观众跟随镜头完成一次完整的划行，也就完成了一次从嘈杂到安静的过渡。</p>
+          <blockquote class="quote">「白不是空，是把颜色还给更值得的地方。」—— 拍摄现场记录</blockquote>
+          <p>为了让「出白」这件事在视觉上成立，摄影团队刻意压低了画面中绿色的饱和度，把晨雾、水汽与逆光共同变成一层薄薄的加白。观众看到的不是被滤镜洗淡的风景，而是光线本身在参与叙事。桨痕从深到浅，尾迹从有到无，情绪也随之从紧绷回到平缓。</p>
+        </div>
+        <div class="story-media">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=70" alt="晨雾中的水面与远山，呈现自愈抠桨出白mv 的低饱和留白基调" loading="lazy" width="900" height="675">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes" class="alt reveal" aria-labelledby="scenes-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">画面章节</span>
+        <h2 id="scenes-title">四个章节，一次完整的呼吸</h2>
+        <p>全片按呼吸节奏拆为四段，每段都在同一个湖面上完成，却各自负责一种情绪的松绑。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="天未亮时的湖岸与远山剪影，对应自愈抠桨出白mv 第一章节 入水" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>第一章 · 入水</h3>
+            <p>天光尚未完全打开，镜头贴在船舷边，第一记桨声打破水面。此段几乎不做剪辑，用长镜头把观众按在节奏里，让身体先安静下来。</p>
+            <div class="card-meta"><span class="tag">长镜头</span><span>04:12</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="浅色水面上缓慢移动的桨影，对应自愈抠桨出白mv 第二章节 抠桨" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>第二章 · 抠桨</h3>
+            <p>反复的划动被拆成手、桨、水三个特写，声音逐渐叠加。重复不是枯燥，而是把注意力从外界收回身体的过程。</p>
+            <div class="card-meta"><span class="tag">节奏</span><span>05:40</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=800&q=70" alt="晨雾弥漫的开阔湖面，对应自愈抠桨出白mv 第三章节 出白" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>第三章 · 出白</h3>
+            <p>雾从水面升起，画面里的色彩被一层层抽走。桨痕变浅，尾迹变淡，观众会忽然意识到自己已经很久没有屏住呼吸。</p>
+            <div class="card-meta"><span class="tag">留白</span><span>06:05</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=800&q=70" alt="小舟靠岸时水面恢复平静，对应自愈抠桨出白mv 第四章节 归岸" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>第四章 · 归岸</h3>
+            <p>船头抵住浅滩，桨被横放在船板上。最后一段保留了大段环境音，水声退出，鸟鸣进入，完成一次自然的收尾。</p>
+            <div class="card-meta"><span class="tag">收束</span><span>03:28</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" class="reveal" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">影像档案</span>
+        <h2 id="library-title">按情绪入口挑选观看顺序</h2>
+        <p>同一部自愈抠桨出白mv，不同状态的人可以看到不同的段落。下面按情绪入口做了分类，点击标签即可筛选。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="影像档案筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="calm">平复焦虑</button>
+        <button class="chip" data-filter="focus">专注练习</button>
+        <button class="chip" data-filter="sleep">入睡前</button>
+        <span class="filter-status" id="filterStatus" aria-live="polite">共 6 条档案</span>
+      </div>
+      <div class="cards" id="archiveGrid">
+        <article class="card" data-cat="calm">
+          <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=70" alt="逆光下的水面波光，用于平复焦虑的片段" loading="lazy" width="800" height="500">
+          <div class="card-body"><h3>逆光桨影 · 八分钟净版</h3><p>去掉配乐只保留环境声，适合在通勤后快速降速。桨声的间隔被刻意拉长，引导呼吸自然变缓。</p><div class="card-meta"><span class="tag">平复焦虑</span><span>08:00</span></div></div>
+        </article>
+        <article class="card" data-cat="focus">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="安静湖面上的细碎水纹，用于专注练习的片段" loading="lazy" width="800" height="500">
+          <div class="card-body"><h3>单桨循环 · 工作前热身</h3><p>把一次完整划动循环放大，节拍稳定，适合在开始深度工作前播放，帮助建立进入状态的仪式感。</p><div class="card-meta"><span class="tag">专注练习</span><span>05:00</span></div></div>
+        </article>
+        <article class="card" data-cat="sleep">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=70" alt="夜色前的水面与远处灯影，用于入睡前观看的片段" loading="lazy" width="800" height="500">
+          <div class="card-body"><h3>归岸慢速 · 睡前低亮度版</h3><p>整体亮度下调，音量控制在较低区间，删去突兀的鸟鸣，适合在睡前作为最后的视觉停留。</p><div class="card-meta"><span class="tag">入睡前</span><span>06:30</span></div></div>
+        </article>
+        <article class="card" data-cat="calm">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="雾气笼罩的山谷湖面，用于平复情绪的片段" loading="lazy" width="800" height="500">
+          <div class="card-body"><h3>雾起之时 · 情绪缓冲带</h3><p>取第三章出白的雾景延长版，画面几乎没有动作，只有雾缓慢移动，适合情绪起伏时观看。</p><div class="card-meta"><span class="tag">平复焦虑</span><span>07:15</span></div></div>
+        </article>
+        <article class="card" data-cat="focus">
+          <img src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=800&q=70" alt="水珠沿桨身滑落的特写，用于专注练习的片段" loading="lazy" width="800" height="500">
+          <div class="card-body"><h3>细节特写 · 注意力锚点</h3><p>手掌、木柄、水珠的连续特写，把观看者注意力锁在极小范围内，是练习感官专注的入门片段。</p><div class="card-meta"><span class="tag">专注练习</span><span>04:45</span></div></div>
+        </article>
+        <article class="card" data-cat="sleep">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="岸边树影与安静水面，用于入睡前放松的片段" loading="lazy" width="800" height="500">
+          <div class="card-body"><h3>岸边余音 · 无对白收尾</h3><p>归岸之后保留的环境音段落，声音层次简单，节奏接近自然呼吸，适合作为一天结束时的陪伴。</p><div class="card-meta"><span class="tag">入睡前</span><span>09:10</span></div></div>
+        </article>
+      </div>
+      <div class="act-bar">
+        <button class="act" id="likeBtn" aria-pressed="false">♡ <span id="likeCount">1286</span> 人喜欢</button>
+        <button class="act" id="saveBtn" aria-pressed="false">☆ 收藏作品</button>
+        <button class="act" id="copyBtn">复制本页链接</button>
+        <button class="act" id="shareBtn">分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="journal" class="alt reveal" aria-labelledby="journal-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">观察笔记</span>
+        <h2 id="journal-title">关于桨声、留白与自愈的近期记录</h2>
+        <p>工作室每两周更新一次观察笔记，记录拍摄现场的微小发现，也回答观众最常提起的问题。</p>
+      </div>
+      <div class="news-list">
+        <li>
+          <span class="news-date">2026 · 11 · 28</span>
+          <h3>为什么桨声比白噪音更容易让人放松</h3>
+          <p>连续且有间隔的木质摩擦声，接近人熟悉的手工节奏。它不像电子白噪音那样均匀，反而因为细微的不规则，更容易被身体接受。</p>
+        </li>
+        <li>
+          <span class="news-date">2026 · 11 · 19</span>
+          <h3>出白不等于过曝：一次色彩取舍的记录</h3>
+          <p>团队在后期尝试过三版调色，最终保留了雾气本身的灰绿，而不是简单提高亮度。留白需要层次，否则会失去可看性。</p>
+        </li>
+        <li>
+          <span class="news-date">2026 · 11 · 07</span>
+          <h3>拍摄日志：清晨五点二十的水面温度</h3>
+          <p>水温略低于气温，桨叶入水时会带起一层薄雾。这个细节后来成为第三章开场的关键画面。</p>
+        </li>
+        <li>
+          <span class="news-date">2026 · 10 · 30</span>
+          <h3>观众来信：我把这段影像设成了午休提示</h3>
+          <p>有观众反馈，把第一章设为午休开始的提示音，比闹钟更不容易产生惊醒后的烦躁感。我们因此补做了无配乐版本。</p>
+        </li>
+        <li>
+          <span class="news-date">2026 · 10 · 16</span>
+          <h3>关于「抠」这个动词的一次讨论</h3>
+          <p>抠不是破坏，而是准确的剔除。删掉多余的音轨、删掉多余的镜头，留下的部分才会显得干净。</p>
+        </li>
+        <li>
+          <span class="news-date">2026 · 09 · 29</span>
+          <h3>湖面之外的延续：线下放映计划</h3>
+          <p>工作室正在筹备小规模线下放映，观众需自带耳机，在安静空间内完整观看一遍，再参加十分钟的静坐。</p>
+        </li>
+      </div>
+      <div class="stats" aria-label="作品数据概览">
+        <div class="stat"><strong>4</strong><span>画面章节</span></div>
+        <div class="stat"><strong>19′25″</strong><span>全片时长</span></div>
+        <div class="stat"><strong>1286</strong><span>观众喜欢</span></div>
+        <div class="stat"><strong>2 周</strong><span>笔记更新频率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="reveal" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faq-title">关于这部影像作品的疑问</h2>
+        <p>点击问题展开答案，内容围绕观看方式、创作理念与使用场景。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">自愈抠桨出白mv 适合什么时候观看？<span class="icon">+</span></button>
+          <div class="faq-a"><p>适合在通勤结束、午休开始、情绪起伏或睡前观看。全片节奏缓慢，建议佩戴耳机，并尽量在完整不被打断的时间段内看完一个章节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有划船经验会影响理解吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>不会。作品刻意弱化了技术细节，重点在声音与节奏。即使从未接触过桨板，也能感受到重复动作带来的稳定感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">「出白」是否意味着画面过曝？<span class="icon">+</span></button>
+          <div class="faq-a"><p>不是。团队保留了雾气的层次和水的细节，只是降低了色彩饱和度，让亮部更柔和。留白是一种取舍，而不是简单提亮。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以用于线下空间播放吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>可以用于小型安静空间的非商业放映，建议提前与工作室联系获取放映说明与音轨建议，以保证观看体验的完整性。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>静水自愈影像工作室</h3>
+        <p>专注制作低刺激、可反复观看的疗愈影像。自愈抠桨出白mv 是我们的第一部长篇作品，记录水面上的节奏与情绪的被放下。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#story">作品缘起</a></li>
+          <li><a href="#scenes">画面章节</a></li>
+          <li><a href="#library">影像档案</a></li>
+          <li><a href="#journal">观察笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <ul>
+          <li><a href="#faq">放映咨询</a></li>
+          <li><a href="#library">收藏作品</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 静水自愈影像工作室 · 保留所有权利</span>
+      <span>影像用于安静观看，请勿在嘈杂环境中外放</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal-box">
+    <h3 id="shareTitle">分享这部影像</h3>
+    <p>把安静传递出去。你可以复制页面链接，发送给需要缓一缓的朋友。</p>
+    <button class="btn" id="modalCopy">复制链接</button>
+    <button class="btn ghost modal-close" id="modalClose">关闭</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "静水自愈影像工作室",
+  "url": "https://example.com/zihuo-qiaojiang-chubai-mv",
+  "description": "自愈抠桨出白mv 是静水自愈影像工作室制作的疗愈系影像作品，以桨声与留白帮助观众找回内在节奏。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "静水自愈影像工作室"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/zihuo-qiaojiang-chubai-mv?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 移动端导航
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单';
+    }
+  });
+
+  // 档案筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#archiveGrid .card');
+  var status = document.getElementById('filterStatus');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var count = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) count++;
+      });
+      status.textContent = '共 ' + count + ' 条档案';
+      showToast(f === 'all' ? '已显示全部档案' : '已筛选：' + chip.textContent.trim());
+    });
+  });
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已标记喜欢，谢谢你的回应' : '已取消喜欢');
+  });
+
+  // 收藏
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏作品';
+    showToast(saved ? '作品已加入收藏' : '已取消收藏');
+  });
+
+  // 复制
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyBtn').addEventListener('click', copyLink);
+
+  // 分享弹窗
+  var shareModal = document.getElementById('shareModal');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    shareModal.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    shareModal.classList.remove('show');
+  });
+  shareModal.addEventListener('click', function(e){
+    if(e.target === shareModal) shareModal.classList.remove('show');
+  });
+  document.getElementById('modalCopy').addEventListener('click', copyLink);
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') shareModal.classList.remove('show');
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 进场动效
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
